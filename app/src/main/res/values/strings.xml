@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">pr31_v2_sagutdinova</string>
+    <string name="name">Геометрические фигуры</string>
+    <string name="reg">Начать</string>
+    <string name="choice">Геометрические фигуры</string>
+    <string name="choose">Выберите фигуру</string>
+    <string name="data">Введите данные для расчета</string>
+    <string name="count">Выполнить расчет</string>
+    <string name="shapeName">Название выбранной фигуры</string>
+    <string name="res">Результат</string>
+    <string name="inputA">Введите а</string>
+    <string name="inputB">Введите b</string>
+    <string-array name="shapes">
+        <item>Круг</item>
+        <item>Треугольник</item>
+    </string-array>
+</resources>
